@@ -1,0 +1,30 @@
+*{
+    font-family:url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+
+}
+:root{
+    --cor-de-fundo:rgb(235, 250, 253);
+}
+body{
+    background-color: var(--cor-de-fundo);
+}
+header{
+    height: 100px; 
+    display: flex;
+    align-items: center;
+    padding-left: 450px;
+    padding-right: 70px;
+    background-color: #242496;
+}
+header h1{
+    color: white;
+}
+
+.conteudo{
+    margin-left: 50px;
+    margin-top: 50px;
+}
